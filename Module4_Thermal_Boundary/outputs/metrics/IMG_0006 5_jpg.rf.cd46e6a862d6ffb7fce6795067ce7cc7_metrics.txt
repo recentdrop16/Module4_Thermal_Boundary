@@ -1,0 +1,4 @@
+Image: c:\Users\Anthony\Downloads\Module4_Thermal_Boundary\thermal_images\IMG_0006 5_jpg.rf.cd46e6a862d6ffb7fce6795067ce7cc7.jpg
+SAM2 Mask: c:\Users\Anthony\Downloads\Module4_Thermal_Boundary\sam2_masks\IMG_0006 5_jpg.rf.cd46e6a862d6ffb7fce6795067ce7cc7_mask.png
+IoU: 0.0000
+Dice: 0.0000
